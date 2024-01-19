@@ -1,3 +1,3 @@
 ### Welcome to the startup-guide wiki!
 
-- [[startup-guide|Startup-Guide]]
+- [[소자본 창업에 대한 전체적인 흐름|소자본 창업에 대한 전체적인 흐름]]
